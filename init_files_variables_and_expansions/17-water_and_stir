@@ -1,2 +1,2 @@
 #!/bin/bash
-echo -e "8o\n5i\n$(echo "$WATER" | tr 'water' '01234')\n4i\n$(echo "$STIR" | tr 'stir' '0123')\n+p" | dc | tr '01234567' 'bestchol'
+printf '%o\n' $(( 5#$(echo "$WATER" | tr 'water' '01234') + 5#$(echo "$STIR" | tr 'stir.' '01234') )) | tr '01234567' 'bestchol'
